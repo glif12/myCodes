@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Andrey/Desktop/C++/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/my_app.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\my_app.dir\\src\\main.cpp.obj -c C:\\Users\\Andrey\\Desktop\\C++\\src\\main.cpp",
+  "file": "C:/Users/Andrey/Desktop/C++/src/main.cpp",
+  "output": "CMakeFiles/my_app.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Andrey/Desktop/C++/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/my_app.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\my_app.dir\\src\\functions.cpp.obj -c C:\\Users\\Andrey\\Desktop\\C++\\src\\functions.cpp",
+  "file": "C:/Users/Andrey/Desktop/C++/src/functions.cpp",
+  "output": "CMakeFiles/my_app.dir/src/functions.cpp.obj"
+}
+]
